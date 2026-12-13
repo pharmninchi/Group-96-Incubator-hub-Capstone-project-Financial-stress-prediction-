@@ -1,0 +1,32 @@
+PROJECT RULES
+
+1. Repository Management
+
+- The main branch is the stable project branch.
+- Major tasks should be completed in separate branches.
+- Changes must be committed with meaningful messages.
+
+2. Data Management
+
+- Original datasets must never be modified.
+- Customer-level data must not be shared publicly.
+- Processed data must be stored separately from raw data.
+
+3. Notebook Management
+
+- Each notebook must have a clear purpose.
+- Use descriptive headings and comments.
+- Run notebooks from beginning to end before committing.
+
+4. Machine Learning
+
+- Use stratified train-validation splitting.
+- Prevent data leakage during preprocessing.
+- Evaluate models using Log Loss and ROC-AUC.
+- Document model selection decisions.
+
+5. Documentation
+
+- Record important findings and decisions.
+- Keep the README updated.
+- Follow the instructor's final submission requirements.
